@@ -1,6 +1,6 @@
 # Dating Agent RL
 
-This is a toy reinforcement learning project for learning tabular RL workflow design.
+**A small reinforcement learning project: an agent learns which conversation move to make next, while a separate language model handles the wording.** I built it to learn how a tabular RL workflow fits together.
 
 The project trains a small Q-learning / SARSA agent over a simplified conversation state space:
 
